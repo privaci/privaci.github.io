@@ -215,17 +215,15 @@ Registration costs will be waived for all travel grant awardees. Travel grant aw
 * Notifications: April 9, 2027
 * Symposium dates: June 10-11, 2027
 
-<!-- #### HOW TO SUBMIT
+#### HOW TO SUBMIT
 
 Please make submissions using [the submission site.](https://cisymposium.eecs.yorku.ca)
-
--->
 
 #### SYMPOSIUM CHAIRS
 
 [Pierre-Luc Déziel](https://www.fd.ulaval.ca/faculte/repertoire-du-personnel/pierre-luc-deziel) (Laval University)
 
-  <br/>
+<br/>
 
 ##### PROGRAM COMMITTEE
 

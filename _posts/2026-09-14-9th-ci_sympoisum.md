@@ -245,6 +245,7 @@ Please make submissions using [the submission site.](https://cisymposium.eecs.yo
 [Lee James Michigan](http://hussman.unc.edu/directory/faculty/lee-mcguigan) (University of North Carolina at Chapel Hill)<br/>
 [Mainack Mondal](https://cse.iitkgp.ac.in/~mainack/) (IIT Kharagpur)<br/>
 [Joel Reardon](https://pages.cpsc.ucalgary.ca/~joel.reardon/) (University of Calgary)<br/>
+[Smirity Kaushik](https://smiritykaushik.github.io) (The George Washington University)<br/>
 [Madelyn Sanfilippo](https://madelynsanfilippo.com) (University of Illinois at Urbana-Champaign)<br/>
 [Alexis Shore Ingber](https://newhouse.syracuse.edu/people/alexis-ingber) (Syracuse University)<br/>
 [Octavian Suciu](https://osuciu.com/) (Google)<br/>
